@@ -1,0 +1,6 @@
+{
+  "name": "JAB Cleaning Service LLC",
+  "description": "HR, workforce scheduling, overtime payroll automation, GPS shift check-ins, full-day fleet route tracking, client feedback and tips, and encrypted document storage for JAB Cleaning Service LLC.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
